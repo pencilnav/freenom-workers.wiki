@@ -21,9 +21,9 @@ Researching on a solution. If you encounter the same problem, please manually lo
 ------
 -单次触发最多续期5个域名
 
-由于Cloudflare限制脚本执行时长，且freenom域名不可批量续期（需要一个一个下单），导致单次触发最多续期5个域名甚至更少。
-正在研究解决方案，如遇到同样问题，可提高Cron触发器执行频率(可以每12小时执行一次）。
+由于Cloudflare限制脚本执行时长，且freenom域名不可批量续期（需要一个一个下单），导致单次触发最多续期15个域名甚至更少。
+正在研究解决方案，如遇到同样问题，可提高Cron触发器执行频率(可以每1小时执行一次）。
 
-Because Cloudflare limits the duration of script execution, and freenom domains can only be renewed one at a time, only five or fewer domains can be renewed at a single execution.
+Because Cloudflare limits the duration of script execution, and freenom domains can only be renewed one at a time, only 15 or fewer domains can be renewed at a single execution.
 
-Researching on a solution. For now, please increase the frequency of Cron trigger execution (12 hours or less) if the same problem is encountered.
+Researching on a solution. For now, please increase the frequency of Cron trigger execution (1 hours or less) if the same problem is encountered.
